@@ -144,12 +144,6 @@ aclImdb/
 .vector_cache/
 glove/
 
-# Image outputs
-*.png
-*.jpg
-*.jpeg
-image/
-
 # Other
 rank_0/
 preprocess/
